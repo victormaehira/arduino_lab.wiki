@@ -11,3 +11,6 @@ https://www.ibm.com/br-pt/watson
 https://www.mongodb.com/cloud/
 <hr>
 node-red
+
+Manage Pallete->Install<br>
+Instalado node-red-dashboard
