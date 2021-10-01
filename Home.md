@@ -19,6 +19,5 @@ Instalado node-red-dashboard
 Watson: https://cloud.ibm.com/
 
 Loja para peças de arduino:<br>
-https://www.filipeflop.com/
-
+https://www.filipeflop.com/<br>
 https://www.mamuteeletronica.com.br/
