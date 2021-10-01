@@ -14,3 +14,6 @@ node-red
 
 Manage Pallete->Install<br>
 Instalado node-red-dashboard
+
+<hr>
+Watson: https://cloud.ibm.com/
