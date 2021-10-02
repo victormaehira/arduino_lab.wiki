@@ -21,3 +21,6 @@ Watson: https://cloud.ibm.com/
 Loja para peças de arduino:<br>
 https://www.filipeflop.com/<br>
 https://www.mamuteeletronica.com.br/
+
+<hr>
+Ver depois a câmera: https://www.filipeflop.com/blog/esp-32-camera-ip/
