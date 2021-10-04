@@ -33,7 +33,7 @@ https://www.filipeflop.com/blog/como-fazer-um-carrinho-de-controle-remoto-simple
 Camera:<br>
 https://alfred.camera/webapp/viewer/
 
-<br>
+<hr>
 <br>Ideia<br>
 Carrinho de controle remoto com arduino<br>
 Camera de celular velho com Alfred camera<br>
