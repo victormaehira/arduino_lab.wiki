@@ -41,3 +41,7 @@ Print da image<br>
 Publicar no face<br>
 Mandar pra API<br>
 bonus: visao computacional com Watson<br>
+
+<br>
+Tutorial AWS Rekognition:<br>
+https://docs.aws.amazon.com/rekognition/latest/dg/images-bytes.html
