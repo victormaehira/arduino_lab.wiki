@@ -40,7 +40,7 @@ Camera de celular velho com Alfred camera<br>
 Print da image<br>
 Publicar no face<br>
 Mandar pra API<br>
-bonus: visao computacional com Watson<br>
+bonus: visao computacional com Watson (obs: no AWS Rekogntion parece mais fácil)<br>
 
 <hr>
 Tutorial AWS Rekognition:<br>
