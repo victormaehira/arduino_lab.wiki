@@ -45,3 +45,8 @@ bonus: visao computacional com Watson (obs: no AWS Rekogntion parece mais fácil
 <hr>
 Tutorial AWS Rekognition:<br>
 https://docs.aws.amazon.com/rekognition/latest/dg/images-bytes.html
+
+<hr>
+Window.speechSynthesis<br>
+text to voice<br>
+Sample: https://github.com/mdn/web-speech-api/
