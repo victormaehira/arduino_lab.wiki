@@ -56,3 +56,13 @@ Sample: https://github.com/mdn/web-speech-api/
 Plugins node-red:<br>
 note-red-node-watson<br>
 telegrambot<br>
+
+<hr>
+Orçamento em https://arduinosantaefigenia.com.br/
+
+* chassi 2wd = 50,00
+* ponte H = 20,00
+* arduino uno = 65,00
+* jumpers = 15,00
+* clip = 5,00 
+* 4 pilhas para motores = 8,00
