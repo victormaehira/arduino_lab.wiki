@@ -50,3 +50,8 @@ https://docs.aws.amazon.com/rekognition/latest/dg/images-bytes.html
 Window.speechSynthesis<br>
 text to voice<br>
 Sample: https://github.com/mdn/web-speech-api/
+
+<hr>
+Plugins node-red:<br>
+note-red-node-watson<br>
+telegrambot<br>
