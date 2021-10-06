@@ -58,7 +58,8 @@ note-red-node-watson<br>
 telegrambot<br>
 
 <hr>
-Orçamento em https://arduinosantaefigenia.com.br/
+Orçamento em https://arduinosantaefigenia.com.br/<br>
+Tutorial: https://www.youtube.com/watch?v=OornqssB-dU
 
 * chassi 2wd = 50,00
 * ponte H = 20,00
