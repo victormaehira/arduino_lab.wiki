@@ -29,6 +29,7 @@ Ver depois a câmera: https://www.filipeflop.com/blog/esp-32-camera-ip/
 Carrinho de controle remoto:<br>
 https://www.filipeflop.com/blog/como-fazer-um-carrinho-de-controle-remoto-simples-com-bluetooth/
 
+Outro site: https://www.arduinoomega.com/kit-start-robo-controlado-por-app
 <hr>
 Camera:<br>
 https://alfred.camera/webapp/viewer/
